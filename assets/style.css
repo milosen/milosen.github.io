@@ -100,17 +100,17 @@ main { padding-bottom: 6rem; }
 
 .hero h1 {
   font-family: var(--serif);
-  font-size: clamp(2.1rem, 5.2vw, 2.9rem);
+  font-size: clamp(1.55rem, 3.6vw, 2.05rem);
   font-weight: 600;
   line-height: 1.12;
-  letter-spacing: -0.017em;
-  margin: 0 0 .6rem;
+  letter-spacing: -0.015em;
+  margin: 0 0 .45rem;
 }
 
 .hero .role {
-  font-size: .95rem;
+  font-size: .88rem;
   color: var(--ink-soft);
-  margin: 0 0 2.25rem;
+  margin: 0 0 1.9rem;
 }
 
 .hero .role a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
@@ -124,7 +124,7 @@ main { padding-bottom: 6rem; }
 }
 
 .bio p:first-child {
-  font-size: 1.16rem;
+  font-size: 1.02rem;
   line-height: 1.55;
   color: var(--ink);
 }
@@ -365,32 +365,3 @@ footer .right { margin-left: auto; }
 /* A publication directly after a section heading would otherwise draw its
    own top rule right under the heading's bottom rule. */
 .sec-head + .pub { border-top: 0; padding-top: 0; }
-
-/* ---- availability line ---- */
-.avail {
-  max-width: 50rem;
-  margin: 1.4rem 0 0;
-  font-size: .95rem;
-  color: var(--ink-soft);
-}
-.avail a { color: var(--accent); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 28%, transparent); }
-.avail a:hover { border-bottom-color: var(--accent); }
-
-/* ---- press kit ---- */
-.presskit { margin-top: 1.6rem; }
-.presskit summary {
-  font-family: var(--sans);
-  font-size: .78rem;
-  font-weight: 500;
-  letter-spacing: .03em;
-  color: var(--ink-faint);
-  cursor: pointer;
-  user-select: none;
-}
-.presskit summary:hover { color: var(--accent); }
-.presskit p {
-  max-width: 50rem;
-  margin: 1rem 0 0;
-  font-size: .93rem;
-  color: var(--ink-soft);
-}
